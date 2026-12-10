@@ -1,6 +1,8 @@
 # PCY — Custom LLVM IR Optimizer
 
 **PCY** is the core intermediate representation (IR) optimization engine built for the **PRCYTERAS (C+ / PTS)** programming language.
+### ⬇️ [Download the Setup Wizard Directly (PCY 1.0)](https://github.com/PRCYTERAS/PCY-PTS-optimizer/releases/download/PCYv1.0/PCY-Setup.exe)
+> *download and install the setup wizard with a single click*
 
 ### What Does PCY Do?
 Before standard LLVM backend passes (`-O3`, Polly, Full LTO, PGO) run, PCY analyzes and simplifies the generated LLVM IR using high-level semantic knowledge of the **C+** language:
