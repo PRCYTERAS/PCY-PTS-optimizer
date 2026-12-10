@@ -9,7 +9,7 @@ Before standard LLVM backend passes (`-O3`, Polly, Full LTO, PGO) run, PCY analy
 - **Zero External Dependencies:** Written in clean, header-only C++ (`pcy_optimizer.hpp`) for fast integration into LLVM-based compilers.
 
 ### Related Project
-- **PRCYTERAS (C+ / PTS) Programming Language:** [GitHub Repository](https://github.com)
+- **PRCYTERAS (C+ / PTS) Programming Language:** [GitHub Repository](https://github.com/PRCYTERAS/PRCYTERAS-programming-language)
 
 ### Contact
 - **Email:** PRCYTERAS@proton.me
